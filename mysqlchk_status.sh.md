@@ -1,4 +1,4 @@
-
+```
 #!/bin/bash
 #
 # This script checks if a mysql server is healthy running on localhost. It will
@@ -56,3 +56,4 @@ else
         /bin/echo -e "\r\n"
 fi
 
+```
