@@ -1,4 +1,4 @@
-# iptables:
+# iptables
 
 ```
 /etc/init.d/iptables save
@@ -11,7 +11,7 @@ This will save all rules in /etc/sysconfig/iptables, then just enable the iptabl
  
 ```
 
-# hostname:
+# hostname
 
 ```
 
