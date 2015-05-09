@@ -8,3 +8,5 @@
 5. 数据拷贝完成，则I/O操作完成
  
 http://blog.csdn.net/colzer/article/details/8169075
+
+http://blog.csdn.net/hguisu/article/details/7453390
