@@ -1,0 +1,6 @@
+
+performance_schema_max_table_instances=400
+
+table_definition_cache=400
+
+table_open_cache=256
