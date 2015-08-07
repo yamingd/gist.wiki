@@ -5,3 +5,6 @@
 3. http://oleb.net/blog/2014/05/how-dropbox-uses-cplusplus-cross-platform-development/
 4. https://github.com/libmx3/mx3
 5. Android编译系统 http://www.cnblogs.com/hibraincol/archive/2011/05/31/2063867.html
+6. http://www.skyscanner.net/blogs/developing-mobile-cross-platform-library-part-1-exploring
+7. http://www.skyscanner.net/blogs/developing-mobile-cross-platform-library-part-2-c
+8. http://www.skyscanner.net/blogs/developing-mobile-cross-platform-library-part-3-javascript
