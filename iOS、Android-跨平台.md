@@ -8,3 +8,4 @@
 6. http://www.skyscanner.net/blogs/developing-mobile-cross-platform-library-part-1-exploring
 7. http://www.skyscanner.net/blogs/developing-mobile-cross-platform-library-part-2-c
 8. http://www.skyscanner.net/blogs/developing-mobile-cross-platform-library-part-3-javascript
+9. http://stackoverflow.com/questions/11330180/porting-libcurl-on-android-with-ssl-support
