@@ -11,3 +11,4 @@
 9. http://stackoverflow.com/questions/11330180/porting-libcurl-on-android-with-ssl-support
 10. http://ieroot.com/2015/03/29/1728.html
 11. NDK http://www.linuxidc.com/Linux/2011-09/42638p2.htm
+12. Android.mk http://blog.sina.com.cn/s/blog_602f8770010148ce.html
