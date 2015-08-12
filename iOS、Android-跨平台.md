@@ -12,3 +12,4 @@
 10. How to compile libcurl.so with ssl support for android jni http://ieroot.com/2015/03/29/1728.html
 11. NDK http://www.linuxidc.com/Linux/2011-09/42638p2.htm
 12. Android.mk http://blog.sina.com.cn/s/blog_602f8770010148ce.html
+13. C++ support with the Android NDK http://mobilepearls.com/labs/native-android-api/ndk/docs/CPLUSPLUS-SUPPORT.html
