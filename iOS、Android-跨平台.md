@@ -13,3 +13,4 @@
 11. NDK http://www.linuxidc.com/Linux/2011-09/42638p2.htm
 12. Android.mk http://blog.sina.com.cn/s/blog_602f8770010148ce.html
 13. C++ support with the Android NDK http://mobilepearls.com/labs/native-android-api/ndk/docs/CPLUSPLUS-SUPPORT.html
+14. JNI 数据类型转换 http://blog.sina.com.cn/s/blog_54eed5480100vllk.html
