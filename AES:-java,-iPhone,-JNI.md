@@ -59,6 +59,23 @@
 
 ```
 
++ (NSString*)dataHex:(NSData *)data{
+    /* Returns hexadecimal string of NSData. Empty string if data is empty.   */
+    const unsigned char *dataBuffer = (const unsigned char *)[data bytes];
+    if (!dataBuffer){
+        return [NSString string];
+    }
+    
+    NSUInteger          dataLength  = [data length];
+    NSMutableString     *hexString  = [NSMutableString stringWithCapacity:(dataLength * 2)];
+    
+    for (int i = 0; i < dataLength; ++i){
+        [hexString appendFormat:@"%02x", (unsigned int)dataBuffer[i]];
+    }
+    //LOG(@"hexString: %@", hexString);
+    return [NSString stringWithString:hexString];
+}
+
 + (NSString*)aes128Encrypt:(NSString*)text salt:(NSString*)salt iv:(NSString *)iv{
     
     char keyPtr[kCCKeySizeAES128+1];
@@ -188,6 +205,14 @@ static NSString* digits = @"0123456789abcdef";
     return nil;
     
 }
+
+
+```
+
+### JNI OpenSSL
+
+```
+
 
 
 ```
