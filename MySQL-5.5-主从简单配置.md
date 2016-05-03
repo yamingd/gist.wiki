@@ -41,7 +41,7 @@ server-id	= 1
 # 主节点准备
 
 ```
-mysql> grant replication on *.* to 'rep2'@'localhost' identified by 'rep2';
+mysql> grant replication slave on *.* to 'rep2'@'localhost' identified by 'rep2';
 mysql> flush tables with read lock;
 Query OK, 0 rows affected
  
