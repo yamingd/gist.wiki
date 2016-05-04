@@ -107,7 +107,7 @@ auto_increment_increment=1
 
 ```
 mysql> show master status;
-mysql> change master to master_host='127.0.0.1', master_port='3306', master_log_file='mysql-bin.000002', master_log_pos='1999', master_user='rep2', master_password='rep2', master-connect-retry=60;
+mysql> change master to master_host='127.0.0.1', master_port=3306, master_log_file='mysql-bin.000002', master_log_pos=1999, master_user='rep2', master_password='rep2', master-connect-retry=60;
 mysql> start slave;
 mysql> stop slave; 停止slave
 ```
