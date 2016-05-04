@@ -1,3 +1,5 @@
+https://mariadb.com/kb/en/mariadb/change-master-to/#master_connect_retry
+
 # 检查配置
 
 检测master/slave的replication是否正常
